@@ -1,0 +1,19 @@
+# Capturi de ecran - nu trebuie versionate
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Fișiere temporare
+*.tmp
+*.bak
+*.log
+
+# Directoare
+screenshots/
+
+# Fișiere OS
+.DS_Store
+Thumbs.db
+desktop.ini
+

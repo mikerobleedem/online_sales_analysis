@@ -1,0 +1,39 @@
+INSTRUCȚIUNI RAPIDE PENTRU CONFIGURAREA GIT
+===========================================
+
+OPȚIUNEA 1: Rulați scriptul automat
+-------------------------------------
+1. Dublu-click pe fișierul: configurare_git.bat
+2. Urmați instrucțiunile
+3. Faceți captură de ecran după configurare
+
+OPȚIUNEA 2: Rulați manual în Command Prompt
+---------------------------------------------
+1. Deschideți Command Prompt
+2. Navigați la directorul task3:
+   cd "C:\Users\Diac Mihai\Desktop\project1\task3"
+
+3. Rulați comenzile (înlocuiți cu datele dvs):
+   git config --global user.name "Numele Dvs"
+   git config --global user.email "email@example.com"
+
+4. Verificați configurarea:
+   git config --list
+
+5. Faceți captură de ecran și salvați ca: screenshots\01-git-config.png
+
+OPȚIUNEA 3: Rulați scriptul PowerShell
+---------------------------------------
+1. Click dreapta pe: configurare_git.ps1
+2. Selectați "Run with PowerShell"
+3. Urmați instrucțiunile
+4. Faceți captură de ecran după configurare
+
+COMENZI RAPIDE (Copy-Paste)
+----------------------------
+git config --global user.name "Alex Student"
+git config --global user.email "alex.student@example.com"
+git config --list
+
+Pentru mai multe detalii, vezi: CONFIGURARE_COMPLETA.md
+

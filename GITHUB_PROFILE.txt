@@ -1,0 +1,14 @@
+Link către contul GitHub:
+
+https://github.com/YOUR_USERNAME
+
+NOTĂ: Înlocuiți YOUR_USERNAME cu numele dvs de utilizator GitHub real.
+
+Pentru a obține link-ul:
+1. Deschideți https://github.com
+2. Faceți login
+3. Click pe avatar-ul dvs (colțul dreapta sus)
+4. Click pe "Your profile"
+5. Copiați URL-ul din bara de adrese
+6. Lipiți-l aici
+
